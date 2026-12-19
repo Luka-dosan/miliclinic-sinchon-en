@@ -1,0 +1,2256 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>リフティング | ミリクリニック 新村</title>
+<meta name="description" content="ミリクリニック 新村のリフティング。診断主導、レイヤード、医師による施術。時間だけが、元には戻せないもの。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mili Clinic Sinchon">
+<meta property="og:title" content="リフティング | ミリクリニック 新村">
+<meta property="og:image" content="https://miliclinic-sinchon-en.vercel.app/assets/images/og/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mili Clinic Sinchon">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://miliclinic-sinchon-en.vercel.app/jp/lifting.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="リフティング | ミリクリニック 新村">
+<meta name="twitter:image" content="https://miliclinic-sinchon-en.vercel.app/assets/images/og/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- common.css is host-served on production. Comment out below if previewing standalone. -->
+<link rel="stylesheet" href="../assets/css/common.css">
+
+<!--
+  NOTE for deploy:
+  Image paths below use the absolute Vercel URL so the preview renders real content.
+  Before deploying, find/replace:
+    ../assets/images/lifting/
+    →
+    ../assets/images/lifting/
+-->
+
+<style>
+/* =========================================================
+   LIFTING — Mili Clinic Sinchon
+   Monochrome editorial, Apple-tight spacing, TU-style restraint
+   ========================================================= */
+
+:root {
+  /* Apple Design System — colors */
+  --lf-white:    #FFFFFF;
+  --lf-paper:    #F5F5F7;   /* Apple parchment */
+  --lf-mist:     #E8E8ED;
+  --lf-line:     rgba(0, 0, 0, 0.08);   /* Apple hairline */
+  --lf-line-2:   rgba(0, 0, 0, 0.12);
+  --lf-ink:      #1D1D1F;   /* Apple universal ink, never pure black */
+  --lf-ink-2:    #2A2A2C;
+  --lf-ink-3:    #424245;   /* secondary text */
+  --lf-mute:     #86868B;   /* Apple muted */
+  --lf-mute-2:   #B8B8BC;
+  --lf-dark:     #1D1D1F;   /* dark surface — Apple uses near-black, never pure */
+  --lf-dark-2:   #2A2A2C;
+
+  /* Type — Cormorant Garamond italic reserved for display per brand brief.
+     Everything else: Inter (Apple's off-platform substitute for SF Pro). */
+  --lf-serif:    'Cormorant Garamond', 'Times New Roman', serif;
+  --lf-sans:     "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+
+  /* Motion — Apple default ease-in-out */
+  --lf-ease:     cubic-bezier(0.4, 0, 0.6, 1);
+  --lf-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Radii — Apple's ladder: 0 / 8 / 18 / 980 */
+  --lf-r-card:   18px;
+  --lf-r-pill:   980px;
+  --lf-r-small:  8px;
+
+  --lf-gut:      clamp(28px, 6vw, 120px);
+}
+
+/* ---------------- Reset within .lf ---------------- */
+.lf, .lf * { box-sizing: border-box; }
+.lf em { font-style: normal; }
+.lf {
+  background: var(--lf-white);
+  color: var(--lf-ink);
+  font-family: var(--lf-sans);
+  font-weight: 300;
+  letter-spacing: 0.005em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+.lf img { display: block; max-width: 100%; }
+.lf h1, .lf h2, .lf h3, .lf h4 { margin: 0; }
+.lf p { margin: 0; }
+
+/* ---------------- Reveal primitive ---------------- */
+.lf-rv { opacity: 0; transform: translateY(28px); transition: opacity 1.1s var(--lf-ease), transform 1.1s var(--lf-ease); }
+.lf-rv.is-in { opacity: 1; transform: none; }
+.lf-rv.d1 { transition-delay: .08s; }
+.lf-rv.d2 { transition-delay: .16s; }
+.lf-rv.d3 { transition-delay: .24s; }
+
+/* ---------------- Shared type ---------------- */
+.lf-eyebrow {
+  display: inline-block;
+  position: relative;
+  padding-left: 42px;
+  font-family: var(--lf-sans);
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  font-weight: 400;
+  color: var(--lf-ink-3);
+  white-space: nowrap;
+  line-height: 1;
+}
+.lf-eyebrow::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 50%;
+  transform: translateY(-50%);
+  width: 28px; height: 1px;
+  background: currentColor; opacity: .6;
+}
+.lf-eyebrow--light { color: rgba(255,255,255,0.72); }
+.lf-eyebrow--light::before { background: rgba(255,255,255,0.55); }
+
+.lf-display {
+  font-family: var(--lf-sans);
+  
+  font-weight: 300;
+  line-height: 0.96;
+  letter-spacing: -0.018em;
+}
+
+/* ---------------- Section running head ---------------- */
+.lf-rule {
+  position: relative;
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: clamp(20px, 3vw, 40px);
+  padding: 28px var(--lf-gut);
+  font-family: var(--lf-sans);
+  font-size: 10.5px;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--lf-mute);
+  background: var(--lf-white);
+  border-top: 1px solid var(--lf-line);
+}
+.lf-rule__num { color: var(--lf-ink); font-weight: 400; }
+.lf-rule__bar { height: 1px; background: var(--lf-line); }
+.lf-rule__name { color: var(--lf-ink); font-weight: 400; }
+.lf-rule--dark { background: var(--lf-ink); color: rgba(255,255,255,0.5); border-color: rgba(255,255,255,0.12); }
+.lf-rule--dark .lf-rule__num,
+.lf-rule--dark .lf-rule__name { color: #fff; }
+.lf-rule--dark .lf-rule__bar { background: rgba(255,255,255,0.18); }
+.lf-rule--paper { background: var(--lf-paper); }
+
+/* =========================================================
+   HERO
+   ========================================================= */
+.lf-hero {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  min-height: 720px;
+  max-height: 1080px;
+  background: var(--lf-white);
+  color: var(--lf-ink);
+  overflow: hidden;
+}
+.lf-hero__media {
+  position: absolute; inset: 0;
+  background: var(--lf-white) url('../assets/images/lifting/hero.jpg') center/cover no-repeat;
+  opacity: 1;
+  transform: scale(1.06);
+  animation: lfHeroDrift 18s var(--lf-ease) forwards;
+  transition: filter 0.1s linear, transform 0.1s linear;
+}
+@keyframes lfHeroDrift {
+  to { transform: scale(1.0); }
+}
+.lf-hero__media::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: rgba(255,255,255,0.5);
+  transition: background 0.1s linear;
+}
+
+.lf-hero__top {
+  position: absolute;
+  top: clamp(28px, 5vh, 56px);
+  left: var(--lf-gut);
+  right: var(--lf-gut);
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  font-family: var(--lf-sans);
+  font-size: 10.5px;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--lf-ink);
+}
+.lf-hero__crumb { display: flex; align-items: center; gap: 14px; }
+.lf-hero__crumb i { width: 18px; height: 1px; background: var(--lf-ink); display: inline-block; }
+
+.lf-hero__inner {
+  position: relative; z-index: 2;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lf-hero__title {
+  position: relative;
+  z-index: 5;
+  font-family: var(--lf-sans);
+  font-weight: 600;
+  font-size: clamp(54px, 10vw, 160px);
+  line-height: 0.92;
+  letter-spacing: -0.025em;
+  margin: 0;
+  text-align: center;
+  color: var(--lf-ink);
+  text-wrap: balance;
+  display: inline-flex;
+  justify-content: center;
+}
+.lf-hero__title span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(60px);
+  filter: blur(8px);
+  animation: lfTitleLetterIn 1.1s var(--lf-ease-out) forwards;
+}
+.lf-hero__title span:nth-child(1) { animation-delay: 0.30s; }
+.lf-hero__title span:nth-child(2) { animation-delay: 0.42s; }
+.lf-hero__title span:nth-child(3) { animation-delay: 0.54s; }
+.lf-hero__title span:nth-child(4) { animation-delay: 0.66s; }
+.lf-hero__title span:nth-child(5) { animation-delay: 0.78s; }
+.lf-hero__title span:nth-child(6) { animation-delay: 0.90s; }
+.lf-hero__title span:nth-child(7) { animation-delay: 1.02s; }
+
+@keyframes lfTitleLetterIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+.lf-hero__title small {
+  display: block;
+  font-family: var(--lf-sans);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--lf-ink-3);
+  margin-bottom: clamp(28px, 4vh, 48px);
+}
+.lf-hero__copy {
+  font-family: var(--lf-sans);
+  font-weight: 300;
+  font-size: clamp(19px, 1.5vw, 26px);
+  line-height: 1.45;
+  letter-spacing: -0.018em;
+  color: var(--lf-ink);
+  max-width: 560px;
+  margin-bottom: clamp(48px, 7vh, 80px);
+}
+.lf-hero__copy em { font-style: normal; color: var(--lf-ink); }
+.lf-hero__copy strong {
+  font-weight: 500;
+  color: var(--lf-ink);
+}
+
+.lf-hero__stats {
+  display: flex;
+  gap: clamp(48px, 7vw, 96px);
+  align-items: baseline;
+  margin-top: clamp(40px, 5vh, 64px);
+}
+.lf-hero__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.lf-hero__stat-num {
+  font-family: var(--lf-sans);
+  font-weight: 200;
+  font-size: clamp(48px, 5vw, 80px);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--lf-ink);
+}
+.lf-hero__stat-label {
+  font-family: var(--lf-sans);
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-weight: 400;
+  color: var(--lf-ink-3);
+}
+@media (max-width: 720px) {
+  .lf-hero__stats { gap: 32px; }
+  .lf-hero__stat-num { font-size: 36px; }
+}
+
+.lf-hero__foot {
+  position: absolute;
+  bottom: clamp(22px, 3vh, 36px);
+  left: var(--lf-gut);
+  right: var(--lf-gut);
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 24px;
+  font-family: var(--lf-sans);
+  font-size: 10.5px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--lf-ink);
+}
+.lf-hero__scroll { display: flex; align-items: center; gap: 14px; }
+.lf-hero__scroll i {
+  display: inline-block;
+  width: 1px; height: 40px;
+  background: var(--lf-ink);
+  transform-origin: top;
+  animation: lfスクロールLine 2.6s ease-in-out infinite;
+}
+@keyframes lfスクロールLine {
+  0%   { transform: scaleY(0); transform-origin: top; }
+  45%  { transform: scaleY(1); transform-origin: top; }
+  55%  { transform: scaleY(1); transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
+}
+
+/* =========================================================
+   INTRO STATEMENT — connective tissue between hero & philosophy
+   ========================================================= */
+.lf-intro {
+  position: relative;
+  width: 100vw;
+  background: var(--lf-white);
+  padding: clamp(120px, 18vh, 200px) var(--lf-gut) clamp(120px, 18vh, 200px);
+}
+.lf-intro__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: clamp(48px, 8vw, 140px);
+  align-items: end;
+  max-width: 1640px;
+  margin: 0 auto;
+}
+.lf-intro__lead {
+  font-family: var(--lf-sans);
+  
+  font-weight: 400;
+  font-size: clamp(36px, 4.6vw, 72px);
+  line-height: 1.08;
+  letter-spacing: -0.012em;
+  color: var(--lf-ink);
+  text-wrap: balance;
+}
+.lf-intro__lead em {  }
+.lf-intro__body {
+  font-family: var(--lf-sans);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--lf-ink-3);
+  max-width: 520px;
+  letter-spacing: -0.012em;
+}
+.lf-intro__body + .lf-intro__body { margin-top: 22px; }
+
+@media (max-width: 880px) {
+  .lf-intro__grid { grid-template-columns: 1fr; gap: 40px; align-items: start; }
+}
+
+/* =========================================================
+   PHILOSOPHY — horizontal pin, smooth lerp
+   ========================================================= */
+.lf-philosophy {
+  position: relative;
+  width: 100vw;
+  background: var(--lf-paper);
+  height: 360vh; /* JS overrides with exact value */
+}
+.lf-philosophy__pin {
+  position: sticky;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--lf-paper);
+}
+
+.lf-philosophy__head {
+  position: absolute;
+  top: clamp(40px, 8vh, 88px);
+  left: var(--lf-gut);
+  right: var(--lf-gut);
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  pointer-events: none;
+}
+.lf-philosophy__head-l { display: flex; flex-direction: column; gap: 18px; }
+.lf-philosophy__head-r {
+  display: none; /* Bottom progress bar already says "スクロール” — avoid double messaging. */
+}
+
+.lf-philosophy__viewport {
+  position: absolute;
+  inset: 0 0 120px 0;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.lf-philosophy__track {
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+  gap: clamp(32px, 4vw, 80px);
+  padding: 0 var(--lf-gut);
+  will-change: transform;
+}
+
+.lf-philosophy__panel {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Intro panel */
+.lf-philosophy__intro {
+  width: clamp(420px, 36vw, 600px);
+  padding-right: clamp(20px, 3vw, 60px);
+  align-self: center;
+  margin-top: 80px;
+}
+.lf-philosophy__intro-title {
+  font-family: var(--lf-sans);
+  
+  font-weight: 600;
+  font-size: clamp(56px, 6.4vw, 112px);
+  line-height: 1.0;
+  letter-spacing: -0.018em;
+  margin: 36px 0 32px;
+  color: var(--lf-ink);
+}
+.lf-philosophy__intro-body {
+  font-family: var(--lf-sans);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--lf-ink-3);
+  max-width: 440px;
+  letter-spacing: -0.012em;
+}
+
+/* Card panels */
+.lf-philosophy__card {
+  width: clamp(320px, 25vw, 400px);
+  align-self: center;
+  margin-top: 40px;
+}
+.lf-philosophy__media {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: var(--lf-mist);
+  overflow: hidden;
+  margin-bottom: 24px;
+  position: relative;
+  border-radius: var(--lf-r-card);
+}
+.lf-philosophy__media img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transform: scale(1.02);
+  transition: transform 1.2s var(--lf-ease-out);
+}
+.lf-philosophy__media::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 60%, rgba(0,0,0,0.08) 100%);
+  pointer-events: none;
+}
+.lf-philosophy__num {
+  font-family: var(--lf-sans);
+  font-style: normal;
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--lf-mute);
+  margin-bottom: 14px;
+}
+.lf-philosophy__name {
+  font-family: var(--lf-sans);
+  
+  font-weight: 600;
+  font-size: clamp(26px, 2.1vw, 34px);
+  line-height: 1.15;
+  letter-spacing: -0.005em;
+  margin: 0 0 16px;
+  color: var(--lf-ink);
+}
+.lf-philosophy__desc {
+  font-family: var(--lf-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--lf-ink-3);
+  max-width: 360px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* Tail card — closes the horizontal sequence */
+.lf-philosophy__tail {
+  width: clamp(320px, 26vw, 400px);
+  align-self: center;
+  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  padding-left: clamp(20px, 3vw, 40px);
+  border-left: 1px solid var(--lf-line);
+  height: clamp(280px, 36vh, 360px);
+}
+.lf-philosophy__tail h3 {
+  font-family: var(--lf-sans);
+  
+  font-weight: 400;
+  font-size: clamp(28px, 2.4vw, 38px);
+  line-height: 1.15;
+  letter-spacing: -0.008em;
+  margin: 0;
+  color: var(--lf-ink);
+}
+.lf-philosophy__tail p {
+  font-family: var(--lf-sans);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--lf-ink-3);
+  max-width: 320px;
+  letter-spacing: -0.01em;
+}
+
+/* Progress */
+.lf-philosophy__progress {
+  position: absolute;
+  bottom: clamp(16px, 2vh, 24px);
+  left: var(--lf-gut);
+  right: var(--lf-gut);
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-family: var(--lf-sans);
+  font-size: 10.5px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--lf-mute);
+  pointer-events: none;
+}
+.lf-philosophy__progress-current { color: var(--lf-ink); font-weight: 400; }
+.lf-philosophy__progress-bar {
+  flex: 1; height: 1px; background: var(--lf-line); position: relative;
+}
+.lf-philosophy__progress-fill {
+  position: absolute; inset: 0 auto 0 0;
+  width: 0%; background: var(--lf-ink);
+  transition: width 0.18s linear;
+}
+.lf-philosophy__progress-hint {
+  display: flex; align-items: center; gap: 10px;
+  color: var(--lf-mute-2);
+}
+.lf-philosophy__progress-hint svg { width: 18px; height: 8px; }
+
+@media (max-width: 880px) {
+  .lf-philosophy { height: auto; }
+  .lf-philosophy__pin { position: relative; height: auto; padding: 120px 0 100px; }
+  .lf-philosophy__head { position: relative; top: auto; left: auto; right: auto; padding: 0 24px; margin-bottom: 60px; }
+  .lf-philosophy__viewport { position: relative; inset: auto; overflow: visible; }
+  .lf-philosophy__track {
+    flex-direction: column; gap: 72px; padding: 0 24px;
+    transform: none !important;
+  }
+  .lf-philosophy__intro,
+  .lf-philosophy__card,
+  .lf-philosophy__tail { width: 100%; max-width: 460px; margin: 0 auto; padding: 0; border: 0; height: auto; }
+  .lf-philosophy__progress { display: none; }
+}
+
+/* =========================================================
+   STRATA — 5-band full-bleed depth diagram
+   ========================================================= */
+.lf-layered {
+  position: relative;
+  width: 100vw;
+  background: var(--lf-white);
+  padding: clamp(100px, 14vh, 160px) 0 0;
+}
+.lf-layered__head {
+  padding: 0 var(--lf-gut);
+  margin-bottom: clamp(80px, 11vh, 140px);
+  max-width: 980px;
+}
+.lf-layered__title {
+  font-family: var(--lf-sans);
+  font-weight: 600;
+  font-size: clamp(44px, 5.6vw, 84px);
+  line-height: 1.04;
+  letter-spacing: -0.028em;
+  margin: 32px 0 32px;
+  color: var(--lf-ink);
+}
+.lf-layered__lede {
+  font-family: var(--lf-sans);
+  font-weight: 400;
+  font-size: clamp(17px, 1.2vw, 21px);
+  line-height: 1.65;
+  color: var(--lf-ink-3);
+  max-width: 560px;
+  letter-spacing: -0.014em;
+}
+
+.lf-strata {
+  position: relative;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+}
+.lf-strata__band {
+  position: relative;
+  width: 100%;
+  min-height: 28vh;
+  padding: clamp(48px, 7vh, 80px) var(--lf-gut);
+  display: grid;
+  grid-template-columns: 180px 1fr 1fr;
+  align-items: center;
+  gap: clamp(24px, 4vw, 80px);
+  border-top: 1px solid rgba(0,0,0,0.08);
+  transition: background 0.8s var(--lf-ease);
+}
+/* Gradient palette — top is lightest, bottom is deepest */
+.lf-strata__band[data-depth="0"] { background: #FBF8F4; }
+.lf-strata__band[data-depth="1"] { background: #F2E9DC; }
+.lf-strata__band[data-depth="2"] { background: #E5D5BD; }
+.lf-strata__band[data-depth="3"] { background: #D4BC9A; }
+.lf-strata__band[data-depth="4"] { background: #B8997A; color: #FFFFFF; }
+
+.lf-strata__band[data-depth="4"] .lf-strata__layer,
+.lf-strata__band[data-depth="4"] .lf-strata__depth,
+.lf-strata__band[data-depth="4"] .lf-strata__sublabel {
+  color: #FFFFFF;
+}
+.lf-strata__band[data-depth="4"] .lf-strata__device {
+  border-color: rgba(255,255,255,0.45);
+  color: #FFFFFF;
+}
+
+.lf-strata__depth {
+  font-family: var(--lf-sans);
+  font-weight: 600;
+  font-size: clamp(40px, 5vw, 76px);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--lf-ink);
+}
+.lf-strata__center {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.lf-strata__sublabel {
+  font-family: var(--lf-sans);
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--lf-ink-3);
+  font-weight: 400;
+}
+.lf-strata__layer {
+  font-family: var(--lf-sans);
+  font-weight: 400;
+  font-size: clamp(26px, 2.4vw, 38px);
+  line-height: 1.1;
+  letter-spacing: -0.018em;
+  color: var(--lf-ink);
+}
+.lf-strata__devices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-start;
+}
+.lf-strata__device {
+  font-family: var(--lf-sans);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  padding: 9px 18px;
+  border: 1px solid rgba(0,0,0,0.18);
+  border-radius: var(--lf-r-pill);
+  color: var(--lf-ink);
+  background: transparent;
+  transition: background 0.4s var(--lf-ease);
+}
+.lf-strata__device--empty {
+  border-style: dashed;
+  opacity: 0.5;
+  font-style: italic;
+}
+
+@media (max-width: 880px) {
+  .lf-strata__band {
+    grid-template-columns: 100px 1fr;
+    grid-template-rows: auto auto;
+    min-height: auto;
+    padding: 40px 24px;
+    gap: 16px;
+  }
+  .lf-strata__depth { font-size: 32px; grid-row: span 2; }
+  .lf-strata__center { grid-column: 2; }
+  .lf-strata__devices { grid-column: 1 / -1; }
+  .lf-strata__layer { font-size: 22px; }
+}
+
+/* =========================================================
+   MILI PROTOCOL — 3 alternating steps
+   ========================================================= */
+.lf-protocol {
+  position: relative;
+  width: 100vw;
+  background: var(--lf-paper);
+  padding: clamp(120px, 18vh, 200px) 0 0;
+}
+.lf-protocol__head {
+  padding: 0 var(--lf-gut);
+  margin: 0 0 clamp(80px, 12vh, 140px);
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.lf-protocol__title {
+  font-family: var(--lf-sans);
+  
+  font-weight: 600;
+  font-size: clamp(46px, 6vw, 96px);
+  line-height: 1.0;
+  letter-spacing: -0.018em;
+  color: var(--lf-ink);
+}
+.lf-protocol__lede {
+  font-family: var(--lf-sans);
+  font-weight: 400;
+  font-size: clamp(17px, 1.15vw, 19px);
+  line-height: 1.6;
+  color: var(--lf-ink-3);
+  max-width: 600px;
+  letter-spacing: -0.014em;
+}
+
+.lf-protocol__steps {
+  display: flex;
+  flex-direction: column;
+}
+
+.lf-protocol__step {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  position: relative;
+}
+.lf-protocol__step + .lf-protocol__step {
+  border-top: 1px solid var(--lf-line);
+}
+.lf-protocol__step:nth-child(even) { direction: rtl; }
+.lf-protocol__step:nth-child(even) > * { direction: ltr; }
+
+.lf-protocol__media {
+  position: relative;
+  width: 100%;
+  min-height: clamp(440px, 72vh, 760px);
+  overflow: hidden;
+  background: var(--lf-mist);
+}
+.lf-protocol__media img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transform: scale(1.05);
+  transition: transform 1.8s var(--lf-ease-out);
+}
+.lf-protocol__step.is-in .lf-protocol__media img { transform: scale(1.0); }
+
+.lf-protocol__text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(56px, 9vh, 112px) clamp(36px, 6vw, 96px);
+  position: relative;
+}
+.lf-protocol__step-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 24px;
+  margin-bottom: clamp(28px, 4vh, 44px);
+  font-family: var(--lf-sans);
+  font-size: 10.5px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+}
+.lf-protocol__step-num { color: var(--lf-mute); }
+.lf-protocol__step-time { color: var(--lf-ink-3); }
+.lf-protocol__step-name {
+  font-family: var(--lf-sans);
+  
+  font-weight: 400;
+  font-size: clamp(36px, 4vw, 68px);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  margin: 0 0 32px;
+  color: var(--lf-ink);
+}
+.lf-protocol__step-desc {
+  font-family: var(--lf-sans);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--lf-ink-3);
+  max-width: 460px;
+  margin-bottom: 32px;
+  letter-spacing: -0.012em;
+}
+.lf-protocol__step-meta {
+  font-family: var(--lf-sans);
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--lf-ink-3);
+  letter-spacing: 0.015em;
+  max-width: 460px;
+  padding-top: 22px;
+  border-top: 1px solid var(--lf-line);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 24px;
+}
+.lf-protocol__step-meta dt {
+  font-family: var(--lf-sans);
+  font-size: 10.5px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--lf-mute);
+  font-weight: 400;
+}
+.lf-protocol__step-meta dd { margin: 0; color: var(--lf-ink-3); }
+
+@media (max-width: 880px) {
+  .lf-protocol__step { grid-template-columns: 1fr; min-height: auto; }
+  .lf-protocol__step:nth-child(even) { direction: ltr; }
+  .lf-protocol__media { min-height: 56vh; }
+  .lf-protocol__text { padding: 56px 24px 72px; }
+}
+
+/* =========================================================
+   LINEUP — dark grid, 6 devices
+   ========================================================= */
+.lf-lineup {
+  position: relative;
+  width: 100vw;
+  background: var(--lf-ink);
+  color: #fff;
+  padding: clamp(120px, 18vh, 200px) 0 clamp(140px, 22vh, 240px);
+}
+.lf-lineup__head {
+  padding: 0 var(--lf-gut);
+  margin-bottom: clamp(80px, 12vh, 140px);
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.lf-lineup__title {
+  font-family: var(--lf-sans);
+  
+  font-weight: 600;
+  font-size: clamp(46px, 6vw, 96px);
+  line-height: 1.0;
+  letter-spacing: -0.018em;
+}
+.lf-lineup__lede {
+  font-family: var(--lf-sans);
+  font-weight: 400;
+  font-size: clamp(17px, 1.15vw, 19px);
+  line-height: 1.6;
+  color: rgba(255,255,255,0.7);
+  max-width: 600px;
+  letter-spacing: -0.014em;
+}
+
+.lf-lineup__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(255,255,255,0.12);
+  border-left: 1px solid rgba(255,255,255,0.12);
+  margin: 0 var(--lf-gut);
+}
+.lf-lineup__card {
+  position: relative;
+  padding: clamp(42px, 4.5vw, 72px) clamp(36px, 4vw, 56px) clamp(42px, 4.5vw, 64px);
+  border-right: 1px solid rgba(255,255,255,0.12);
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  display: flex;
+  flex-direction: column;
+  min-height: clamp(440px, 56vh, 540px);
+  overflow: hidden;
+  transition: background 0.6s var(--lf-ease);
+}
+.lf-lineup__card:hover { background: rgba(255,255,255,0.03); }
+
+.lf-lineup__card-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.22;
+  pointer-events: none;
+  transition: opacity 0.8s var(--lf-ease), transform 1.2s var(--lf-ease);
+}
+.lf-lineup__card-media img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.lf-lineup__card:hover .lf-lineup__card-media {
+  opacity: 0.38;
+  transform: scale(1.02);
+}
+
+.lf-lineup__card > *:not(.lf-lineup__card-media) {
+  position: relative; z-index: 2;
+}
+
+.lf-lineup__card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: clamp(48px, 7vh, 80px);
+  font-family: var(--lf-sans);
+  font-size: 10.5px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+}
+.lf-lineup__card-num { color: rgba(255,255,255,0.5); }
+.lf-lineup__card-depth { color: rgba(255,255,255,0.7); text-align: right; }
+
+.lf-lineup__card-name {
+  font-family: var(--lf-sans);
+  
+  font-weight: 400;
+  font-size: clamp(40px, 4vw, 64px);
+  line-height: 1.0;
+  letter-spacing: -0.012em;
+  margin: 0 0 24px;
+  color: #fff;
+}
+.lf-lineup__card-tagline {
+  font-family: var(--lf-sans);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.5;
+  color: rgba(255,255,255,0.82);
+  max-width: 320px;
+  margin-bottom: auto;
+  letter-spacing: -0.012em;
+}
+.lf-lineup__card-meta {
+  margin-top: 36px;
+  font-family: var(--lf-sans);
+  font-size: 12px;
+  line-height: 1.85;
+  color: rgba(255,255,255,0.6);
+  letter-spacing: 0.01em;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255,255,255,0.14);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 20px;
+}
+.lf-lineup__card-meta dt {
+  font-family: var(--lf-sans);
+  font-size: 10px;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  font-weight: 400;
+}
+.lf-lineup__card-meta dd { margin: 0; color: rgba(255,255,255,0.9); }
+
+@media (max-width: 1100px) {
+  .lf-lineup__grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 720px) {
+  .lf-lineup__grid { grid-template-columns: 1fr; margin: 0 24px; }
+  .lf-lineup__card { min-height: 0; padding: 56px 28px; }
+}
+
+/* =========================================================
+   BEFORE & AFTER — editorial placeholder
+   ========================================================= */
+.lf-ba {
+  position: relative;
+  width: 100vw;
+  background: var(--lf-white);
+  padding: clamp(120px, 18vh, 200px) var(--lf-gut);
+}
+.lf-ba__inner {
+  max-width: 1640px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(48px, 8vw, 140px);
+  align-items: center;
+}
+.lf-ba__title {
+  font-family: var(--lf-sans);
+  
+  font-weight: 600;
+  font-size: clamp(44px, 5.6vw, 84px);
+  line-height: 1.03;
+  letter-spacing: -0.015em;
+  margin: 24px 0 28px;
+  color: var(--lf-ink);
+}
+.lf-ba__lede {
+  font-family: var(--lf-sans);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--lf-ink-3);
+  max-width: 460px;
+  margin-bottom: 36px;
+  letter-spacing: -0.012em;
+}
+.lf-ba__note {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--lf-sans);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 400;
+  color: var(--lf-ink-3);
+  padding: 12px 22px;
+  border: 1px solid var(--lf-line);
+  border-radius: var(--lf-r-pill);
+  background: var(--lf-white);
+}
+.lf-ba__note i { width: 6px; height: 6px; border-radius: 50%; background: var(--lf-ink); display: inline-block; }
+
+.lf-ba__frames {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  position: relative;
+}
+.lf-ba__frame {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  background: var(--lf-paper);
+  overflow: hidden;
+  border: 1px solid var(--lf-line);
+  border-radius: var(--lf-r-card);
+}
+.lf-ba__frame::before,
+.lf-ba__frame::after {
+  content: "";
+  position: absolute;
+  background: var(--lf-mute-2);
+  opacity: 0.5;
+}
+.lf-ba__frame::before { top: 20%; left: 18%; right: 18%; height: 1px; }
+.lf-ba__frame::after  { top: 20%; bottom: 20%; left: 50%; width: 1px; }
+.lf-ba__frame-tag {
+  position: absolute;
+  top: 18px; left: 18px;
+  font-family: var(--lf-sans);
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--lf-ink-3);
+}
+.lf-ba__frame--after .lf-ba__frame-tag { color: var(--lf-ink); }
+
+@media (max-width: 880px) {
+  .lf-ba__inner { grid-template-columns: 1fr; gap: 48px; }
+}
+
+/* =========================================================
+   FAQ
+   ========================================================= */
+.lf-faq {
+  position: relative;
+  width: 100vw;
+  background: var(--lf-paper);
+  padding: clamp(120px, 18vh, 200px) var(--lf-gut);
+}
+.lf-faq__inner {
+  max-width: 1640px;
+  margin: 0 auto;
+}
+.lf-faq__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(48px, 8vw, 140px);
+  align-items: end;
+  margin-bottom: clamp(72px, 10vh, 120px);
+}
+.lf-faq__title {
+  font-family: var(--lf-sans);
+  
+  font-weight: 600;
+  font-size: clamp(44px, 5.6vw, 88px);
+  line-height: 1.0;
+  letter-spacing: -0.018em;
+  margin: 24px 0 0;
+  color: var(--lf-ink);
+}
+.lf-faq__note {
+  font-family: var(--lf-sans);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--lf-ink-3);
+  max-width: 420px;
+  letter-spacing: -0.012em;
+}
+.lf-faq__list { border-top: 1px solid var(--lf-ink); }
+.lf-faq__item { border-bottom: 1px solid var(--lf-line); }
+.lf-faq__q {
+  width: 100%;
+  background: none;
+  border: 0;
+  padding: clamp(28px, 3.6vh, 44px) 0;
+  display: grid;
+  grid-template-columns: 40px 1fr auto;
+  gap: clamp(24px, 4vw, 60px);
+  align-items: center;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--lf-sans);
+  
+  font-weight: 400;
+  font-size: clamp(20px, 1.9vw, 30px);
+  line-height: 1.3;
+  color: var(--lf-ink);
+  transition: color 0.4s var(--lf-ease);
+}
+.lf-faq__q:hover { color: var(--lf-ink-3); }
+.lf-faq__q-num {
+  font-family: var(--lf-sans);
+  font-style: normal;
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--lf-mute);
+  font-weight: 400;
+}
+
+.lf-faq__plus {
+  flex: 0 0 auto;
+  width: 16px; height: 16px;
+  position: relative;
+  transition: transform 0.5s var(--lf-ease);
+}
+.lf-faq__plus::before,
+.lf-faq__plus::after {
+  content: ''; position: absolute; background: var(--lf-ink);
+}
+.lf-faq__plus::before { top: 50%; left: 0; right: 0; height: 1px; transform: translateY(-50%); }
+.lf-faq__plus::after  { top: 0; bottom: 0; left: 50%; width: 1px; transform: translateX(-50%); transition: transform 0.5s var(--lf-ease); }
+.lf-faq__item.is-open .lf-faq__plus::after { transform: translateX(-50%) scaleY(0); }
+
+.lf-faq__a {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.6s var(--lf-ease);
+}
+.lf-faq__a-inner {
+  display: grid;
+  grid-template-columns: 40px 1fr auto;
+  gap: clamp(24px, 4vw, 60px);
+  padding: 0 0 clamp(28px, 3.6vh, 44px);
+}
+.lf-faq__a-inner > div:nth-child(2) {
+  font-family: var(--lf-sans);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.75;
+  color: var(--lf-ink-3);
+  max-width: 720px;
+}
+
+@media (max-width: 720px) {
+  .lf-faq__head { grid-template-columns: 1fr; gap: 28px; }
+  .lf-faq__q,
+  .lf-faq__a-inner { grid-template-columns: 32px 1fr auto; gap: 18px; }
+}
+
+/* =========================================================
+   CTA
+   ========================================================= */
+.lf-cta {
+  position: relative;
+  width: 100vw;
+  min-height: 80vh;
+  background: var(--lf-ink);
+  color: #fff;
+  overflow: hidden;
+  padding: clamp(120px, 18vh, 200px) var(--lf-gut);
+}
+.lf-cta__media {
+  position: absolute; inset: 0;
+  background: #0A0A0A url('../assets/images/lifting/cta.png') center/cover no-repeat;
+  opacity: 0.38;
+}
+.lf-cta__media::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.4), rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.55));
+}
+.lf-cta__inner {
+  position: relative; z-index: 2;
+  max-width: 1640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: clamp(32px, 5vh, 56px);
+}
+.lf-cta__title {
+  font-family: var(--lf-sans);
+  
+  font-weight: 600;
+  font-size: clamp(48px, 6.4vw, 112px);
+  line-height: 0.98;
+  letter-spacing: -0.022em;
+  margin: 12px 0 0;
+  max-width: none;
+  text-wrap: balance;
+}
+.lf-cta__sub {
+  font-family: var(--lf-sans);
+  font-weight: 400;
+  font-size: clamp(17px, 1.15vw, 19px);
+  line-height: 1.6;
+  color: rgba(255,255,255,0.82);
+  max-width: 520px;
+  letter-spacing: -0.014em;
+}
+.lf-cta__actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+  align-self: flex-start;
+}
+.lf-cta__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 28px;
+  border: 1px solid rgba(255,255,255,0.55);
+  border-radius: var(--lf-r-pill);
+  color: #fff;
+  font-family: var(--lf-sans);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: -0.005em;
+  text-transform: none;
+  text-decoration: none;
+  background: transparent;
+  transition: background 0.4s var(--lf-ease), color 0.4s var(--lf-ease), border-color 0.4s var(--lf-ease), transform 0.18s var(--lf-ease);
+  cursor: pointer;
+}
+.lf-cta__btn:hover { background: rgba(255,255,255,0.08); }
+.lf-cta__btn:active { transform: scale(0.96); }
+.lf-cta__btn:focus-visible { outline: 2px solid #0071e3; outline-offset: 3px; }
+.lf-cta__btn--solid { background: #fff; color: var(--lf-ink); border-color: #fff; }
+.lf-cta__btn--solid:hover { background: #f5f5f7; color: var(--lf-ink); border-color: #f5f5f7; }
+
+.lf-cta__foot {
+  position: relative;
+  z-index: 2;
+  margin-top: clamp(80px, 12vh, 140px);
+  padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.18);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  font-family: var(--lf-sans);
+  font-size: 11.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.7);
+  max-width: 1640px;
+  margin-left: auto; margin-right: auto;
+}
+.lf-cta__foot div span {
+  display: block;
+  font-family: var(--lf-sans);
+  font-size: 10px;
+  letter-spacing: 0.32em;
+  color: rgba(255,255,255,0.45);
+  margin-bottom: 8px;
+}
+@media (max-width: 720px) {
+  .lf-cta__foot { grid-template-columns: 1fr 1fr; }
+}
+
+/* === Mili Floating Buttons (5) === */
+.mili-float{position:fixed;right:24px;bottom:24px;z-index:90;display:flex;flex-direction:column;gap:8px}
+.mili-float-btn{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#FFFFFF;border:1px solid rgba(0,0,0,0.08);box-shadow:0 4px 14px rgba(0,0,0,0.08);transition:transform .25s,background .2s;color:#1A1A1A;text-decoration:none}
+.mili-float-btn:hover{transform:translateY(-3px)}
+.mili-float-btn svg{width:22px;height:22px}
+.mili-float-btn.kakao{background:#FEE500;color:#1A1A1A;border-color:#FEE500}
+.mili-float-btn.whatsapp{background:#25D366;color:#fff;border-color:#25D366}
+.mili-float-btn.line{background:#06C755;color:#fff;border-color:#06C755}
+.mili-float-btn.wechat{background:#7BB32E;color:#fff;border-color:#7BB32E}
+.mili-float-btn.instagram{background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF);color:#fff;border-color:transparent}
+@media (max-width:640px){.mili-float{right:16px;bottom:16px}.mili-float-btn{width:42px;height:42px}.mili-float-btn svg{width:18px;height:18px}}
+
+
+/* 모바일에서 Philosophy 가로 스크롤 섹션 통째 숨김 */
+@media (max-width: 880px) {
+  .lf-philosophy { display: none !important; }
+}
+
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Japanese font */
+:root { --jp-sans: "Noto Sans JP", "SF Pro Display", system-ui, -apple-system, sans-serif; }
+body, .lf, .mc-index { font-family: var(--jp-sans) !important; }
+</style>
+</head>
+<body>
+
+<!-- ===========================================
+     HEADER — DO NOT MODIFY
+=========================================== -->
+<header class="mili-header">
+    <div class="mili-header-inner">
+        <a href="/jp/index.html" class="mili-logo" aria-label="Mili Clinic Sinchon"><img src="/assets/images/logo/logo.png" alt="Mili Clinic Sinchon"></a>
+        <nav class="mili-nav">
+            <ul class="mili-nav-list">
+                <li class="mili-nav-item"><a href="/jp/about.html" class="mili-nav-link">ミリクリニック 新村<span class="mili-nav-caret"></span></a>
+                    <div class="mili-dropdown">
+                        <a href="/jp/about.html">クリニックについて</a>
+                        <a href="/jp/tour.html">院内見学</a>
+                        <a href="/jp/equipment.html">医療機器</a>
+                        <a href="/jp/location.html">アクセス</a>
+                        <a href="/jp/schedule.html">診療日程</a>
+                    </div>
+                </li>
+                <li class="mili-nav-item"><a href="lifting.html" class="mili-nav-link active">リフティング</a></li>
+                <li class="mili-nav-item"><a href="/jp/minimal-surgery.html" class="mili-nav-link">ミニマルサージェリー</a></li>
+                <li class="mili-nav-item"><a href="/jp/skin-care.html" class="mili-nav-link">スキンケア</a></li>
+                <li class="mili-nav-item"><a href="/jp/laser-hair-removal.html" class="mili-nav-link">レーザー脱毛</a></li>
+                <li class="mili-nav-item"><a href="/jp/body-shaping.html" class="mili-nav-link">ボディシェイピング</a></li>
+                <li class="mili-nav-item"><a href="/jp/promotion.html" class="mili-nav-link">プロモーション</a></li>
+            </ul>
+        </nav>
+        <div class="mili-lang">
+            <button type="button" class="mili-lang-toggle" aria-haspopup="true" aria-expanded="false">JP
+                <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+            </button>
+            <div class="mili-lang-menu">
+                <a href="/en/index.html" class="mili-lang-item">EN</a>
+                <a href="https://sinchon.miliclinic.co.kr" target="_blank" rel="noopener" class="mili-lang-item">KO</a>
+                <a href="/cn/lifting.html" class="mili-lang-item">CN</a>
+                <a href="/tw/lifting.html" class="mili-lang-item">TW</a>
+                <a href="/jp/about.html" class="mili-lang-item active">JP</a>
+            </div>
+        </div>
+        <a href="https://map.naver.com/p/entry/place/1113713455?c=15.43,0,0,0,dh&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202605251045&locale=ko&svcName=map_pcv5" target="_blank" rel="noopener" class="mili-cta">ご予約<svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <button class="mili-burger" aria-label="Menu" onclick="document.getElementById('mili-mobile-nav').classList.add('open');document.body.style.overflow='hidden'"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mili-mobile-nav" id="mili-mobile-nav">
+        <button class="mili-mobile-nav-close" onclick="document.getElementById('mili-mobile-nav').classList.remove('open');document.body.style.overflow=''">&times;</button>
+        <ul class="mili-mobile-nav-list">
+            <li><span>ミリクリニック 新村</span>
+                <ul class="mili-mobile-sub">
+                    <li><a href="/jp/about.html">クリニックについて</a></li>
+                    <li><a href="/jp/tour.html">院内見学</a></li>
+                    <li><a href="/jp/equipment.html">医療機器</a></li>
+                    <li><a href="/jp/schedule.html">診療日程</a></li>
+                    <li><a href="/jp/location.html">アクセス</a></li>
+                </ul>
+            </li>
+            <li><a href="/jp/lifting.html">リフティング</a></li>
+            <li><a href="/jp/minimal-surgery.html">ミニマルサージェリー</a></li>
+            <li><a href="/jp/skin-care.html">スキンケア</a></li>
+            <li><a href="/jp/laser-hair-removal.html">レーザー脱毛</a></li>
+            <li><a href="/jp/body-shaping.html">ボディシェイピング</a></li>
+            <li><a href="/jp/promotion.html">プロモーション</a></li>
+            <li><a href="https://map.naver.com/p/entry/place/1113713455?c=15.43,0,0,0,dh&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202605251045&locale=ko&svcName=map_pcv5" target="_blank" rel="noopener">ご予約</a></li>
+        </ul>
+
+        <div class="mili-mobile-lang">
+            <span class="mili-mobile-lang-label">言語</span>
+            <div class="mili-mobile-lang-list">
+                <a href="/en/index.html" class="mili-mobile-lang-item">EN</a>
+                <a href="https://sinchon.miliclinic.co.kr" target="_blank" rel="noopener" class="mili-mobile-lang-item">KO</a>
+                <a href="/cn/lifting.html" class="mili-mobile-lang-item">CN</a>
+                <a href="/tw/lifting.html" class="mili-mobile-lang-item">TW</a>
+                <a href="/jp/about.html" class="mili-mobile-lang-item active">JP</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="lf">
+
+  <!-- ============================== HERO ============================== -->
+  <section class="lf-hero">
+    <div class="lf-hero__media"></div>
+
+    <div class="lf-hero__top">
+      <div class="lf-hero__crumb"><span>ミリクリニック 新村</span><i></i><span>リフティング</span></div>
+    </div>
+
+    <div class="lf-hero__inner">
+      <h1 class="lf-hero__title" aria-label="リフティング">
+        <span>リ</span><span>フ</span><span>テ</span><span>ィ</span><span>ン</span><span>グ</span>
+      </h1>
+    </div>
+    <div class="lf-hero__foot">
+      <div class="lf-hero__scroll"><span>スクロール</span><i></i></div>
+    </div>
+  </section>
+
+  <!-- ============================== INTRO ============================== -->
+  <div class="lf-rule">
+    <div class="lf-rule__num">I</div>
+    <div class="lf-rule__bar"></div>
+    <div class="lf-rule__name">ステートメント</div>
+  </div>
+
+  <section class="lf-intro">
+    <div class="lf-intro__grid">
+      <h2 class="lf-intro__lead lf-rv">
+        <em>リフティングは、機器ではない。</em><br>
+        それは、判断の連なり —<br>
+        まず読み、次に重ね、止めるべき時に止める。
+      </h2>
+      <div>
+        <p class="lf-intro__body lf-rv d1">ミリクリニック 新村では、同じプロトコルは二つとありません。機器を選ぶ前に、お顔を読みます。エネルギーは、積み重ねるのではなく、レイヤーします。抑制は、設計の一部です。</p>
+        <p class="lf-intro__body lf-rv d2">すべてのショットは担当医師によって施され、すべてのセッションは、お顔が「もう十分」と告げた時に終わります。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== PHILOSOPHY ============================== -->
+  <div class="lf-rule lf-rule--paper">
+    <div class="lf-rule__num">II</div>
+    <div class="lf-rule__bar"></div>
+    <div class="lf-rule__name">フィロソフィー</div>
+  </div>
+
+  <section class="lf-philosophy" id="lfPhilosophy">
+    <div class="lf-philosophy__pin">
+
+      <div class="lf-philosophy__head">
+        <div class="lf-philosophy__head-l">
+          <span class="lf-eyebrow">五つの原則</span>
+        </div>
+        <div class="lf-philosophy__head-r">スクロールして<br>進む</div>
+      </div>
+
+      <div class="lf-philosophy__viewport">
+        <div class="lf-philosophy__track" id="lfPhilosophyTrack">
+
+          <div class="lf-philosophy__panel lf-philosophy__intro">
+            <h2 class="lf-philosophy__intro-title"><em>なぜ、リフティングを</em><br>ミリで。</h2>
+            <p class="lf-philosophy__intro-body">リフティングは、機器ではありません。それは判断の連なりです — 何を読むか、何を重ねるか、どこで止めるか。五つの原則が、ミリクリニック 新村のすべてのプロトコルを導きます。</p>
+          </div>
+
+          <article class="lf-philosophy__panel lf-philosophy__card">
+            <div class="lf-philosophy__media">
+              <img src="../assets/images/lifting/philosophy-01.jpg" alt="">
+            </div>
+            <div class="lf-philosophy__num">— 01 / 05</div>
+            <h3 class="lf-philosophy__name"><em>診断が、先。</em></h3>
+            <p class="lf-philosophy__desc">機器を選ぶ前に、お顔を読みます。皮膚の厚さ、SMASの位置、脂肪の分布、加齢のパターン — まず分析し、その後に施術します。</p>
+          </article>
+
+          <article class="lf-philosophy__panel lf-philosophy__card">
+            <div class="lf-philosophy__media">
+              <img src="../assets/images/lifting/philosophy-02.png" alt="">
+            </div>
+            <div class="lf-philosophy__num">— 02 / 05</div>
+            <h3 class="lf-philosophy__name"><em>レイヤード・リフティング。</em></h3>
+            <p class="lf-philosophy__desc">SMAS、真皮、筋膜 — それぞれの層は、異なるエネルギーに反応します。熟練の仕立て屋が生地を縫い合わせるように、私たちは機器を組み合わせます。正確に、意図的に、レイヤーで。</p>
+          </article>
+
+          <article class="lf-philosophy__panel lf-philosophy__card">
+            <div class="lf-philosophy__media">
+              <img src="../assets/images/lifting/philosophy-03.jpg" alt="">
+            </div>
+            <div class="lf-philosophy__num">— 03 / 05</div>
+            <h3 class="lf-philosophy__name"><em>医師の手。</em></h3>
+            <p class="lf-philosophy__desc">すべてのショットは、医師が施します。委任はなく、近道もありません。角度、深さ、回数 — すべては、お顔を読む者によって、その場で決定されます。</p>
+          </article>
+
+          <article class="lf-philosophy__panel lf-philosophy__card">
+            <div class="lf-philosophy__media">
+              <img src="../assets/images/lifting/philosophy-04.jpg" alt="">
+            </div>
+            <div class="lf-philosophy__num">— 04 / 05</div>
+            <h3 class="lf-philosophy__name"><em>適切な密度を、<br>多いショットではなく。</em></h3>
+            <p class="lf-philosophy__desc">より多いエネルギーが、より良いリフティングではありません。お顔が本当に必要とする場所にショットを置き、必要のない場所では止めます。抑制は、設計の一部です。</p>
+          </article>
+
+          <article class="lf-philosophy__panel lf-philosophy__card">
+            <div class="lf-philosophy__media">
+              <img src="../assets/images/lifting/philosophy-05.jpg" alt="">
+            </div>
+            <div class="lf-philosophy__num">— 05 / 05</div>
+            <h3 class="lf-philosophy__name"><em>繊細な洗練。</em></h3>
+            <p class="lf-philosophy__desc">引っ張られたような表情はなく、明らかな張りもありません。お顔は、同じお顔のまま — ただ、より澄み、より輪郭が定まり、より休まったお顔に。その結果は、自ずと、静かに語ります。</p>
+          </article>
+
+          <aside class="lf-philosophy__panel lf-philosophy__tail">
+            <span class="lf-eyebrow">セクション終了</span>
+            <h3><em>五つの原則、<br>一つのプロトコル。</em></h3>
+            <p>その原則が、お顔に届く様子 — 層ごとに — 続きます。</p>
+          </aside>
+
+        </div>
+      </div>
+
+      <div class="lf-philosophy__progress">
+        <span class="lf-philosophy__progress-current" id="lfPhilosophyCurrent">01</span>
+        <div class="lf-philosophy__progress-bar"><div class="lf-philosophy__progress-fill" id="lfPhilosophyFill"></div></div>
+        <span>05</span>
+        <span class="lf-philosophy__progress-hint">
+          <svg viewBox="0 0 18 8"><path d="M0 4h16M12 1l4 3-4 3" stroke="currentColor" fill="none" stroke-width="1"/></svg>
+          スクロール
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== LAYERED APPROACH ============================== -->
+  <div class="lf-rule">
+    <div class="lf-rule__num">III</div>
+    <div class="lf-rule__bar"></div>
+    <div class="lf-rule__name">レイヤード・アプローチ</div>
+  </div>
+
+  <section class="lf-layered" id="lfLayered">
+    <div class="lf-layered__head">
+      <span class="lf-eyebrow lf-rv">五つの深さ</span>
+      <h2 class="lf-layered__title lf-rv d1"><em>お顔は、<br>一枚の表面ではない。</em></h2>
+      <p class="lf-layered__lede lf-rv d2">お肌は層で構成されており、それぞれの層は異なる加齢を辿ります。一つの機器だけで、すべての層に到達することはできません。ミリクリニック 新村では、それぞれの層を別々に読み、その層に属するエネルギーを選びます。</p>
+    </div>
+
+    <div class="lf-strata">
+
+      <div class="lf-strata__band" data-depth="0">
+        <div class="lf-strata__depth">0.1mm</div>
+        <div class="lf-strata__center">
+          <div class="lf-strata__sublabel">表層</div>
+          <div class="lf-strata__layer">表皮</div>
+        </div>
+        <div class="lf-strata__devices">
+          <span class="lf-strata__device lf-strata__device--empty">コンディショニング・回復</span>
+        </div>
+      </div>
+
+      <div class="lf-strata__band" data-depth="1">
+        <div class="lf-strata__depth">1.5mm</div>
+        <div class="lf-strata__center">
+          <div class="lf-strata__sublabel">中層</div>
+          <div class="lf-strata__layer">真皮・上層</div>
+        </div>
+        <div class="lf-strata__devices">
+          <span class="lf-strata__device">Thermage</span>
+          <span class="lf-strata__device">Oligio</span>
+          <span class="lf-strata__device">Titanium</span>
+        </div>
+      </div>
+
+      <div class="lf-strata__band" data-depth="2">
+        <div class="lf-strata__depth">3.0mm</div>
+        <div class="lf-strata__center">
+          <div class="lf-strata__sublabel">深層真皮</div>
+          <div class="lf-strata__layer">真皮・下層</div>
+        </div>
+        <div class="lf-strata__devices">
+          <span class="lf-strata__device">TuneFace</span>
+          <span class="lf-strata__device">InMode</span>
+        </div>
+      </div>
+
+      <div class="lf-strata__band" data-depth="3">
+        <div class="lf-strata__depth">4.5mm</div>
+        <div class="lf-strata__center">
+          <div class="lf-strata__sublabel">構造的</div>
+          <div class="lf-strata__layer">SMAS</div>
+        </div>
+        <div class="lf-strata__devices">
+          <span class="lf-strata__device">Ulthera</span>
+          <span class="lf-strata__device">Shurink</span>
+        </div>
+      </div>
+
+      <div class="lf-strata__band" data-depth="4">
+        <div class="lf-strata__depth">深部</div>
+        <div class="lf-strata__center">
+          <div class="lf-strata__sublabel">ボリューム</div>
+          <div class="lf-strata__layer">筋膜・ボリューム</div>
+        </div>
+        <div class="lf-strata__devices">
+          <span class="lf-strata__device">Eve Titan</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================== PROTOCOL ============================== -->
+  <div class="lf-rule lf-rule--paper">
+    <div class="lf-rule__num">IV</div>
+    <div class="lf-rule__bar"></div>
+    <div class="lf-rule__name">ミリ・プロトコル</div>
+  </div>
+
+  <section class="lf-protocol" id="lfProtocol">
+    <div class="lf-protocol__head">
+      <span class="lf-eyebrow lf-rv">三つのステップ・一人の医師</span>
+      <h2 class="lf-protocol__title lf-rv d1"><em>リフティングセッションは、<br>このように展開します。</em></h2>
+      <p class="lf-protocol__lede lf-rv d2">すべてのお顔は、施術前に読まれます。すべてのプロトコルは、一つのショットが施される前に組み立てられます。毎回、三つのステップを、同じ医師が — 最初の読みから、最後のパルスまで。</p>
+    </div>
+
+    <div class="lf-protocol__steps">
+
+      <article class="lf-protocol__step">
+        <div class="lf-protocol__media">
+          <img src="../assets/images/lifting/protocol-01.jpg" alt="">
+        </div>
+        <div class="lf-protocol__text">
+          <div class="lf-protocol__step-top">
+            <span class="lf-protocol__step-num">ステップ 01 / 03</span>
+            <span class="lf-protocol__step-time">15〜20分</span>
+          </div>
+          <h3 class="lf-protocol__step-name"><em>皮膚分析<br>&amp; 読み取り。</em></h3>
+          <p class="lf-protocol__step-desc">目に見えないものを測ります — 皮膚の厚さ、SMASの深さ、弾力、脂肪の分布。お顔は、エネルギーを選ぶ前に、診断画像と臨床医の目で読まれます。</p>
+          <dl class="lf-protocol__step-meta">
+            <dt>ツール</dt><dd>診断画像、臨床評価</dd>
+            <dt>成果</dt><dd>レイヤーマップ、密度プラン、機器候補</dd>
+          </dl>
+        </div>
+      </article>
+
+      <article class="lf-protocol__step">
+        <div class="lf-protocol__media">
+          <img src="../assets/images/lifting/protocol-02.jpg" alt="">
+        </div>
+        <div class="lf-protocol__text">
+          <div class="lf-protocol__step-top">
+            <span class="lf-protocol__step-num">ステップ 02 / 03</span>
+            <span class="lf-protocol__step-time">カスタム・レイヤリング</span>
+          </div>
+          <h3 class="lf-protocol__step-name"><em>カスタム<br>レイヤリング。</em></h3>
+          <p class="lf-protocol__step-desc">七つの利用可能な技術の中から、医師がこのお顔に必要な組み合わせを選びます。層ごとに — SMAS、真皮、表層。プロトコルは、施術室に入る前に描かれます。</p>
+          <dl class="lf-protocol__step-meta">
+            <dt>入力</dt><dd>レイヤーマップ、加齢パターン、患者の目標</dd>
+            <dt>決定</dt><dd>機器選択、ショット数、トリートメントマップ</dd>
+          </dl>
+        </div>
+      </article>
+
+      <article class="lf-protocol__step">
+        <div class="lf-protocol__media">
+          <img src="../assets/images/lifting/protocol-03.jpg" alt="">
+        </div>
+        <div class="lf-protocol__text">
+          <div class="lf-protocol__step-top">
+            <span class="lf-protocol__step-num">ステップ 03 / 03</span>
+            <span class="lf-protocol__step-time">40〜80分</span>
+          </div>
+          <h3 class="lf-protocol__step-name"><em>医師主導の<br>施術。</em></h3>
+          <p class="lf-protocol__step-desc">すべてのショットは、医師によってリアルタイムで施され、お顔の反応に合わせて調整されます。アシスタントはリフティングを行いません。結果は、お顔を読んだその手の仕事です。</p>
+          <dl class="lf-protocol__step-meta">
+            <dt>施術者</dt><dd>担当医師、施術室に常駐</dd>
+            <dt>アフターケア</dt><dd>当日デブリーフ、回復ガイド、フォローアップ予定</dd>
+          </dl>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============================== LINEUP ============================== -->
+  <div class="lf-rule lf-rule--dark">
+    <div class="lf-rule__num">V</div>
+    <div class="lf-rule__bar"></div>
+    <div class="lf-rule__name">リフティング・ラインナップ</div>
+  </div>
+
+  <section class="lf-lineup">
+    <div class="lf-lineup__head">
+      <span class="lf-eyebrow lf-eyebrow--light lf-rv">六つの機器・一室に</span>
+      <h2 class="lf-lineup__title lf-rv d1"><em>すべての主要なエネルギー。<br>一つのプロトコル。</em></h2>
+      <p class="lf-lineup__lede lf-rv d2">一つの機器だけで、お顔をリフトすることはできません。私たちは、すべての主要なリフティング技術を一つの部屋に揃え — このお顔に必要な組み合わせを選びます。ラインナップは言葉。プロトコルは文章です。</p>
+    </div>
+
+    <div class="lf-lineup__grid">
+
+      <article class="lf-lineup__card">
+        <div class="lf-lineup__card-media"><img src="../assets/images/lifting/ulthera.png" alt=""></div>
+        <div class="lf-lineup__card-top">
+          <span class="lf-lineup__card-num">— 01 / 06</span>
+          <span class="lf-lineup__card-depth">4.5 / 3.0 / 1.5 mm</span>
+        </div>
+        <h3 class="lf-lineup__card-name"><em>Ulthera</em></h3>
+        <p class="lf-lineup__card-tagline">ゴールドスタンダード。SMASへの集束超音波 — 非侵襲機器が到達できる、最も深いリフティング・エネルギー。</p>
+        <dl class="lf-lineup__card-meta">
+          <dt>エネルギー</dt><dd>マイクロフォーカス超音波 (MFU-V)</dd>
+          <dt>最適</dt><dd>下顔面の下降、フェイスラインの輪郭</dd>
+        </dl>
+      </article>
+
+      <article class="lf-lineup__card">
+        <div class="lf-lineup__card-media"><img src="../assets/images/lifting/tuneface.jpg" alt=""></div>
+        <div class="lf-lineup__card-top">
+          <span class="lf-lineup__card-num">— 02 / 06</span>
+          <span class="lf-lineup__card-depth">Multi-depth</span>
+        </div>
+        <h3 class="lf-lineup__card-name"><em>TuneFace</em></h3>
+        <p class="lf-lineup__card-tagline">密度調整可能なマイクロフォーカス超音波。力よりも精密さを必要とするお顔のための、より繊細なリフティング言語。</p>
+        <dl class="lf-lineup__card-meta">
+          <dt>エネルギー</dt><dd>チューナブルMFU</dd>
+          <dt>最適</dt><dd>中顔面のリフト、繊細な輪郭形成</dd>
+        </dl>
+      </article>
+
+      <article class="lf-lineup__card">
+        <div class="lf-lineup__card-media"><img src="../assets/images/lifting/oligio-x.png" alt=""></div>
+        <div class="lf-lineup__card-top">
+          <span class="lf-lineup__card-num">— 03 / 06</span>
+          <span class="lf-lineup__card-depth">単極性RF</span>
+        </div>
+        <h3 class="lf-lineup__card-name"><em>Oligio X</em></h3>
+        <p class="lf-lineup__card-tagline">ボリューム的に加熱する単極性高周波 — 下顔面を和らげ、内側から肌を引き締めます。</p>
+        <dl class="lf-lineup__card-meta">
+          <dt>エネルギー</dt><dd>単極性RF</dd>
+          <dt>最適</dt><dd>肌の引き締め、フェイスライン、顔全体のハリ</dd>
+        </dl>
+      </article>
+
+      <article class="lf-lineup__card">
+        <div class="lf-lineup__card-media"><img src="../assets/images/lifting/inmode.jpg" alt=""></div>
+        <div class="lf-lineup__card-top">
+          <span class="lf-lineup__card-num">— 04 / 06</span>
+          <span class="lf-lineup__card-depth">Bipolar RF · Light</span>
+        </div>
+        <h3 class="lf-lineup__card-name"><em>InMode</em></h3>
+        <p class="lf-lineup__card-tagline">RFと光エネルギーを組み合わせるプラットフォーム。一度のご来院で、トーン、テクスチャー、表層リフティングをレイヤーで。</p>
+        <dl class="lf-lineup__card-meta">
+          <dt>エネルギー</dt><dd>双極性RF・光ベース</dd>
+          <dt>最適</dt><dd>トーン補正、表層の引き締め</dd>
+        </dl>
+      </article>
+
+      <article class="lf-lineup__card">
+        <div class="lf-lineup__card-media"><img src="../assets/images/lifting/shurink.jpg" alt=""></div>
+        <div class="lf-lineup__card-top">
+          <span class="lf-lineup__card-num">— 05 / 06</span>
+          <span class="lf-lineup__card-depth">HIFU · 1.5 / 3.0 / 4.5 mm</span>
+        </div>
+        <h3 class="lf-lineup__card-name"><em>Shurink</em></h3>
+        <p class="lf-lineup__card-tagline">三つの深さに渡る高強度集束超音波。すべてのプロトコルと組み合わせられる、信頼できるリフティングのベースライン。</p>
+        <dl class="lf-lineup__card-meta">
+          <dt>エネルギー</dt><dd>HIFU(マルチデプス)</dd>
+          <dt>最適</dt><dd>顔全体のハリ、メンテナンス</dd>
+        </dl>
+      </article>
+
+      <article class="lf-lineup__card">
+        <div class="lf-lineup__card-media"><img src="../assets/images/lifting/titanium.png" alt=""></div>
+        <div class="lf-lineup__card-top">
+          <span class="lf-lineup__card-num">— 06 / 06</span>
+          <span class="lf-lineup__card-depth">単極性RF · 深部</span>
+        </div>
+        <h3 class="lf-lineup__card-name"><em>Titanium</em></h3>
+        <p class="lf-lineup__card-tagline">ボリューム加熱のための深部単極性RF。超音波が届かない構造的深部にまで到達する、代替ではなく補完的な存在です。</p>
+        <dl class="lf-lineup__card-meta">
+          <dt>エネルギー</dt><dd>単極性RF (深部)</dd>
+          <dt>最適</dt><dd>顎下の輪郭、深部の引き締め</dd>
+        </dl>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- ============================== FAQ ============================== -->
+  <div class="lf-rule lf-rule--paper">
+    <div class="lf-rule__num">VI</div>
+    <div class="lf-rule__bar"></div>
+    <div class="lf-rule__name">よくあるご質問</div>
+  </div>
+
+  <section class="lf-faq">
+    <div class="lf-faq__inner">
+      <div class="lf-faq__head">
+        <div class="lf-rv">
+          <span class="lf-eyebrow">五つのご質問</span>
+          <h2 class="lf-faq__title"><em>明快に、<br>お答えします。</em></h2>
+        </div>
+        <p class="lf-faq__note lf-rv d1">ミリクリニック 新村のリフティングについて、よくある五つのご質問。より具体的なご相談は、カウンセリング時にお伺いします。</p>
+      </div>
+
+      <div class="lf-faq__list">
+
+        <div class="lf-faq__item">
+          <button class="lf-faq__q" type="button">
+            <span class="lf-faq__q-num">01</span>
+            <span><em>一度のセッションで、複数のリフティング機器を組み合わせることはできますか?</em></span>
+            <span class="lf-faq__plus" aria-hidden="true"></span>
+          </button>
+          <div class="lf-faq__a">
+            <div class="lf-faq__a-inner">
+              <span></span>
+              <div>はい、ほとんどのプロトコルで、そうしています。SMAS、真皮、表層はそれぞれ異なるエネルギーに反応するため、機器を組み合わせることが、より効果的なアプローチであることが多いです。どの組み合わせが、それぞれのお顔に安全で適切かは、分析時に医師が判断します。</div>
+              <span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lf-faq__item">
+          <button class="lf-faq__q" type="button">
+            <span class="lf-faq__q-num">02</span>
+            <span><em>ダウンタイムは、どのくらい必要ですか?</em></span>
+            <span class="lf-faq__plus" aria-hidden="true"></span>
+          </button>
+          <div class="lf-faq__a">
+            <div class="lf-faq__a-inner">
+              <span></span>
+              <div>ミリクリニック 新村のほとんどのリフティングセッションは、ダウンタイムが最小限です — 軽い赤みや、わずかな引き締まり感が数時間、長くて一日続きます。マイクロニードルRF(Eve Titan)では、1〜2日の間、微細な点状の跡が残ることがあります。具体的な回復期間は、施術前にご説明します。</div>
+              <span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lf-faq__item">
+          <button class="lf-faq__q" type="button">
+            <span class="lf-faq__q-num">03</span>
+            <span><em>効果は、いつ頃から現れますか?</em></span>
+            <span class="lf-faq__plus" aria-hidden="true"></span>
+          </button>
+          <div class="lf-faq__a">
+            <div class="lf-faq__a-inner">
+              <span></span>
+              <div>施術組織が収縮することで、当日から即座のハリが見られることが多いです。構造的な結果 — 新しいコラーゲンと再構築されたサポート — は、8〜12週間かけて徐々に現れ、数ヶ月かけて洗練が続きます。</div>
+              <span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lf-faq__item">
+          <button class="lf-faq__q" type="button">
+            <span class="lf-faq__q-num">04</span>
+            <span><em>施術は、痛みを伴いますか?</em></span>
+            <span class="lf-faq__plus" aria-hidden="true"></span>
+          </button>
+          <div class="lf-faq__a">
+            <div class="lf-faq__a-inner">
+              <span></span>
+              <div>感覚は、機器と深さによって異なります。集束超音波や深部RFは、ショットごとに短い熱感や鋭い感覚を伴います。施術前には表面麻酔を塗布し、強度はリアルタイムで調整します。ほとんどの患者様は、痛みというより、耐えられる感覚だと表現されます。</div>
+              <span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lf-faq__item">
+          <button class="lf-faq__q" type="button">
+            <span class="lf-faq__q-num">05</span>
+            <span><em>リフティングは、どのくらいの頻度で繰り返すべきですか?</em></span>
+            <span class="lf-faq__plus" aria-hidden="true"></span>
+          </button>
+          <div class="lf-faq__a">
+            <div class="lf-faq__a-inner">
+              <span></span>
+              <div>構造的リフティング(Ulthera、TuneFace、Titanium)は通常、12〜18ヶ月ごとの施術を推奨します。より軽度なアプローチ(Shurink、表層RF、マイクロニードルRF)は、各患者様のために設計されたメンテナンスの一環として、多くの場合四半期ごとなど、より頻繁に使用されます。</div>
+              <span></span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CTA ============================== -->
+  <section class="lf-cta">
+    <div class="lf-cta__media"></div>
+    <div class="lf-cta__inner">
+      <span class="lf-eyebrow lf-eyebrow--light">読み取りから始める</span>
+      <h2 class="lf-cta__title"><em>リフティングは、<br>お顔から始まり、<br>機器ではない。</em></h2>
+      <p class="lf-cta__sub">診断カウンセリングをご予約ください。最初の30分間は、メニューではなく、お顔のために費やされます。</p>
+      <div class="lf-cta__actions">
+        <a class="lf-cta__btn lf-cta__btn--solid" href="https://map.naver.com/p/entry/place/1113713455?c=15.43,0,0,0,dh&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202605251045&locale=ko&svcName=map_pcv5" target="_blank" rel="noopener">カウンセリング予約</a>
+        <a class="lf-cta__btn" href="https://pf.kakao.com/_mxadwxb" target="_blank" rel="noopener">カカオトーク</a>
+        <a class="lf-cta__btn" href="https://api.whatsapp.com/send/?phone=821023834697" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="lf-cta__foot">
+      <div><span>電話</span>+82 2-6337-1212</div>
+      <div><span>住所</span>ソウル特別市 麻浦区 新村路 104番地 3階</div>
+      <div><span>診療時間</span>月・水・金 10:00 – 19:00</div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===========================================
+     FOOTER — DO NOT MODIFY (Trimmed for review preview;
+     production uses the full footer from the source file)
+=========================================== -->
+<footer class="mili-footer">
+    <div class="mili-footer-inner">
+        <div class="mili-footer-top">
+            <div class="mili-footer-brand">
+                <div class="mili-footer-logo"><img src="/assets/images/logo/logo.png" alt="Mili Clinic Sinchon"></div>
+                <p class="mili-footer-tagline">ミリクリニックブランドの旗艦店。治療を超えた、新村の静かな安息の場 — 修復と洗練のために。</p>
+                <p class="mili-footer-slogan">「わずか1mmの変化で、美しさを引き出す。」</p>
+            </div>
+            <div class="mili-footer-col">
+                <h5>施術メニュー</h5>
+                <ul>
+                    <li><a href="/jp/lifting.html">リフティング</a></li>
+                    <li><a href="/jp/minimal-surgery.html">ミニマルサージェリー</a></li>
+                    <li><a href="/jp/skin-care.html">スキンケア</a></li>
+                    <li><a href="/jp/laser-hair-removal.html">レーザー脱毛</a></li>
+                    <li><a href="/jp/body-shaping.html">ボディシェイピング</a></li>
+                </ul>
+            </div>
+            <div class="mili-footer-col">
+                <h5>ご来院</h5>
+                <ul>
+                    <li><a href="/jp/location.html">アクセス</a></li>
+                    <li><a href="/jp/schedule.html">診療日程</a></li>
+                </ul>
+            </div>
+            <div class="mili-footer-col">
+                <h5>ネットワーク</h5>
+                <ul>
+                    <li><a href="/jp/promotion.html">プロモーション</a></li>
+                    <li><a href="http://miliclinic.com" target="_blank" rel="noopener">ミリグローバル</a></li>
+                    <li><a href="https://sinchon.miliclinic.co.kr">韓国語サイト</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="mili-footer-messengers">
+            <a href="https://api.whatsapp.com/send/?phone=821023834697&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="mili-msg" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" fill="#25D366"><path d="M17.498 14.382c-.301-.15-1.767-.867-2.04-.966-.273-.101-.473-.15-.673.15-.197.295-.771.964-.944 1.162-.175.195-.349.21-.646.075-.3-.15-1.263-.465-2.403-1.485-.888-.795-1.484-1.77-1.66-2.07-.174-.3-.019-.465.13-.615.136-.135.301-.345.451-.523.146-.181.194-.301.297-.496.1-.21.049-.375-.025-.524-.075-.15-.672-1.62-.922-2.206-.24-.584-.487-.51-.672-.51-.172-.015-.371-.015-.571-.015-.2 0-.523.074-.797.359-.273.3-1.045 1.02-1.045 2.475s1.07 2.865 1.219 3.075c.149.195 2.105 3.195 5.1 4.485.714.3 1.27.48 1.704.629.714.227 1.365.195 1.88.121.574-.091 1.767-.721 2.016-1.426.255-.705.255-1.29.18-1.425-.074-.135-.27-.21-.57-.345m-5.446 7.443h-.016c-1.77 0-3.524-.48-5.055-1.38l-.36-.214-3.75.975 1.005-3.645-.239-.375c-.99-1.575-1.516-3.391-1.516-5.26 0-5.445 4.455-9.885 9.942-9.885 2.654 0 5.145 1.035 7.021 2.91 1.875 1.875 2.909 4.371 2.909 7.026-.004 5.444-4.46 9.885-9.935 9.885M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.447h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.495-8.411"/></svg>
+                <span class="mili-msg-name">WhatsApp</span>
+            </a>
+            <a href="https://mp.weixin.qq.com/s/U3J4SX5NmHNIuaYASOZ-XA" target="_blank" rel="noopener" class="mili-msg" aria-label="WeChat">
+                <svg viewBox="0 0 24 24" fill="#7BB32E"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.328.328 0 0 0 .166-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.594-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.475-1.78 5.687.91 2.214 3.337 3.6 6.116 3.6.453 0 .92-.069 1.386-.205a.79.79 0 0 1 .677.069l1.625 1.05a.36.36 0 0 0 .184.061c.16 0 .29-.132.29-.295 0-.071-.027-.142-.038-.213l-.336-1.245a.66.66 0 0 1-.026-.218.625.625 0 0 1 .25-.499C21.546 17.474 22.5 15.852 22.5 13.94c0-3.213-3.045-5.78-6.572-5.85zm-2.379 2.493c.49 0 .885.401.885.897 0 .495-.395.896-.885.896-.49 0-.885-.401-.885-.896 0-.496.395-.897.885-.897zm4.625 0c.49 0 .885.401.885.897 0 .495-.395.896-.885.896-.49 0-.885-.401-.885-.896 0-.496.395-.897.885-.897z"/></svg>
+                <span class="mili-msg-name">WeChat</span>
+            </a>
+            <a href="https://lin.ee/vd0g3Dr" target="_blank" rel="noopener" class="mili-msg" aria-label="LINE">
+                <svg viewBox="0 0 24 24" fill="#06C755"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+                <span class="mili-msg-name">LINE</span>
+            </a>
+            <a href="https://pf.kakao.com/_mxadwxb/chat" target="_blank" rel="noopener" class="mili-msg" aria-label="カカオトーク">
+                <svg viewBox="0 0 24 24" fill="#FEE500"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.9 1.9 5.4 4.7 6.8L5.6 21.4c-.1.3.2.5.5.4l4.4-2.9c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/><path d="M12 3C6.5 3 2 6.6 2 11c0 2.9 1.9 5.4 4.7 6.8L5.6 21.4c-.1.3.2.5.5.4l4.4-2.9c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8s-4.5-8-10-8z" stroke="#1A1A1A" stroke-width="0.4" fill="#FEE500"/></svg>
+                <span class="mili-msg-name">カカオトーク</span>
+            </a>
+            <a href="https://www.instagram.com/sinchon.miliclinic/" target="_blank" rel="noopener" class="mili-msg" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="#1A1A1A"/></svg>
+                <span class="mili-msg-name">Instagram</span>
+            </a>
+        </div>
+
+        <div class="mili-footer-business">
+            <div>
+                <p><strong>会社名</strong> Mili Clinic Sinchon (&#48128;&#47532;&#51032;&#50896; &#49888;&#52492;)</p>
+                <p><strong>院長</strong> Kim Hye-won, M.D.</p>
+                <p><strong>事業者番号</strong> 166-18-01231</p>
+                <p><strong>情報管理責任者</strong> Kim Hye-won</p>
+            </div>
+            <div>
+                <p><strong>住所</strong> ソウル特別市 麻浦区 新村路 104番地 3階</p>
+                <p><strong>診療時間</strong> 月・水・金 10:00–19:00 / 火・木 10:00–21:00 / 土 10:00–16:00</p>
+                <p><strong>休診日</strong> 日曜・祝日</p>
+                <p><strong>昼休み</strong> 13:00&ndash;14:00</p>
+            </div>
+        </div>
+
+        <div class="mili-footer-bottom">
+            <div>&copy; 2026 Mili Clinic Sinchon. All Rights Reserved.</div>
+            <div class="mili-footer-policies">
+                <a href="/jp/privacy.html">プライバシーポリシー</a>
+                <a href="/jp/non-covered.html">非保険診療項目</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script data-mobile-nav-accordion>
+(function(){
+  const items = document.querySelectorAll('.mili-mobile-nav-list > li');
+  items.forEach(li => {
+    const span = li.querySelector(':scope > span');
+    if (!span) return;
+    span.addEventListener('click', (e) => {
+      e.stopPropagation();
+      li.classList.toggle('open');
+    });
+  });
+})();
+</script>
+<script data-mili-lang>
+(function(){
+  document.querySelectorAll('.mili-lang-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var root = btn.closest('.mili-lang');
+      var open = !root.classList.contains('open');
+      document.querySelectorAll('.mili-lang.open').forEach(function(el){
+        el.classList.remove('open');
+        var t = el.querySelector('.mili-lang-toggle');
+        if (t) t.setAttribute('aria-expanded', 'false');
+      });
+      if (open) {
+        root.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+  document.addEventListener('click', function(){
+    document.querySelectorAll('.mili-lang.open').forEach(function(el){
+      el.classList.remove('open');
+      var t = el.querySelector('.mili-lang-toggle');
+      if (t) t.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+</script>
+
+<script>
+// ============================================
+// Hero — scroll-driven blur + scale + fade
+// ============================================
+(function(){
+  const hero = document.querySelector('.lf-hero');
+  const media = document.querySelector('.lf-hero__media');
+  const title = document.querySelector('.lf-hero__title');
+  if (!hero || !media || !title) return;
+
+  let ticking = false;
+  function onスクロール() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      const rect = hero.getBoundingClientRect();
+      const winH = window.innerHeight;
+      const progress = Math.max(0, Math.min(1, -rect.top / winH));
+      media.style.filter = `blur(${progress * 14}px) brightness(${1 - progress * 0.15})`;
+      media.style.transform = `scale(${1.06 + progress * 0.08})`;
+      title.style.opacity = String(1 - progress * 1.2);
+      title.style.transform = `translateY(${-progress * 60}px)`;
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onスクロール, { passive: true });
+  onスクロール();
+})();
+
+// ====================================================
+// 1) Reveal on scroll
+// ====================================================
+(function(){
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('is-in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.lf-rv').forEach(el => io.observe(el));
+})();
+
+// ====================================================
+// 2) Philosophy — smooth lerped horizontal scroll
+//    Vertical scroll progress → horizontal translateX
+//    rAF lerp so it never feels glued to the scroll wheel
+// ====================================================
+(function(){
+  const section = document.getElementById('lfPhilosophy');
+  const track   = document.getElementById('lfPhilosophyTrack');
+  const fill    = document.getElementById('lfPhilosophyFill');
+  const cur     = document.getElementById('lfPhilosophyCurrent');
+  if (!section || !track) return;
+
+  // Speed: how many viewports of vertical travel per horizontal viewport.
+  // 0.9 = a little faster than 1:1 (track moves slightly ahead of scroll).
+  const SPEED = 0.95;
+  // Lerp smoothing — 0 = no smoothing, 1 = no movement. 0.12 is buttery.
+  const LERP  = 0.12;
+
+  let maxスクロール = 0;
+  let targetX   = 0;
+  let currentX  = 0;
+  let progress  = 0;
+  let raf       = 0;
+  let measured  = false;
+
+  function isMobile() { return window.innerWidth <= 880; }
+
+  function measure() {
+    const trackWidth = track.scrollWidth;
+    const vw         = window.innerWidth;
+    maxスクロール = Math.max(0, trackWidth - vw);
+    const requiredHeight = window.innerHeight + (maxスクロール * SPEED);
+    section.style.height = requiredHeight + 'px';
+    measured = true;
+    sample();
+  }
+
+  function sample() {
+    if (!measured) return;
+    const rect = section.getBoundingClientRect();
+    const winH = window.innerHeight;
+    const total = section.offsetHeight - winH;
+    if (total <= 0) return;
+
+    let p = (-rect.top) / total;
+    p = Math.max(0, Math.min(1, p));
+    progress = p;
+    targetX = -p * maxスクロール;
+  }
+
+  function tick() {
+    if (measured) {
+      currentX += (targetX - currentX) * LERP;
+      if (Math.abs(targetX - currentX) < 0.05) currentX = targetX;
+      track.style.transform = 'translate3d(' + currentX.toFixed(2) + 'px, 0, 0)';
+
+      if (fill) fill.style.width = (progress * 100).toFixed(1) + '%';
+      if (cur) {
+        // 5 stages, scale visually around progress
+        const stage = Math.min(5, Math.max(1, Math.ceil(progress * 5) || 1));
+        const label = String(stage).padStart(2, '0');
+        if (cur.textContent !== label) cur.textContent = label;
+      }
+    }
+    raf = requestAnimationFrame(tick);
+  }
+
+  function onスクロール(){ sample(); }
+  function onResize(){ measure(); }
+
+  measure();
+  window.addEventListener('load', measure);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+  track.querySelectorAll('img').forEach(img => {
+    if (!img.complete) {
+      img.addEventListener('load',  measure, { once: true });
+      img.addEventListener('error', measure, { once: true });
+    }
+  });
+
+  window.addEventListener('scroll', onスクロール, { passive: true });
+  window.addEventListener('resize', onResize);
+  tick();
+})();
+
+// ====================================================
+// 4) Protocol — reveal each step
+// ====================================================
+(function(){
+  const steps = document.querySelectorAll('.lf-protocol__step');
+  if (!steps.length) return;
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('is-in'); });
+  }, { threshold: 0.22 });
+  steps.forEach(s => io.observe(s));
+})();
+
+// ====================================================
+// 5) FAQ — accordion
+// ====================================================
+(function(){
+  document.querySelectorAll('.lf-faq__item').forEach(item => {
+    const btn = item.querySelector('.lf-faq__q');
+    const ans = item.querySelector('.lf-faq__a');
+    if (!btn || !ans) return;
+    btn.addEventListener('click', () => {
+      const isOpen = item.classList.contains('is-open');
+      if (isOpen) {
+        item.classList.remove('is-open');
+        ans.style.maxHeight = '0px';
+      } else {
+        item.classList.add('is-open');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      }
+    });
+  });
+})();
+</script>
+
+<!-- Floating -->
+<div class="mili-float">
+    <a href="https://pf.kakao.com/_mxadwxb/chat" target="_blank" rel="noopener" class="mili-float-btn kakao" aria-label="カカオトーク">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.9 1.9 5.4 4.7 6.8L5.6 21.4c-.1.3.2.5.5.4l4.4-2.9c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/></svg>
+    </a>
+    <a href="https://mp.weixin.qq.com/s/U3J4SX5NmHNIuaYASOZ-XA" target="_blank" rel="noopener" class="mili-float-btn wechat" aria-label="WeChat">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.328.328 0 0 0 .166-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.594-6.348z"/></svg>
+    </a>
+    <a href="https://lin.ee/vd0g3Dr" target="_blank" rel="noopener" class="mili-float-btn line" aria-label="LINE">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zM24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+    </a>
+    <a href="https://api.whatsapp.com/send/?phone=821023834697&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="mili-float-btn whatsapp" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.498 14.382c-.301-.15-1.767-.867-2.04-.966-.273-.101-.473-.15-.673.15-.197.295-.771.964-.944 1.162-.175.195-.349.21-.646.075-.3-.15-1.263-.465-2.403-1.485-.888-.795-1.484-1.77-1.66-2.07-.174-.3-.019-.465.13-.615.136-.135.301-.345.451-.523.146-.181.194-.301.297-.496.1-.21.049-.375-.025-.524-.075-.15-.672-1.62-.922-2.206-.24-.584-.487-.51-.672-.51-.172-.015-.371-.015-.571-.015-.2 0-.523.074-.797.359-.273.3-1.045 1.02-1.045 2.475s1.07 2.865 1.219 3.075c.149.195 2.105 3.195 5.1 4.485.714.3 1.27.48 1.704.629.714.227 1.365.195 1.88.121.574-.091 1.767-.721 2.016-1.426.255-.705.255-1.29.18-1.425-.074-.135-.27-.21-.57-.345m-5.446 7.443h-.016c-1.77 0-3.524-.48-5.055-1.38l-.36-.214-3.75.975 1.005-3.645-.239-.375c-.99-1.575-1.516-3.391-1.516-5.26 0-5.445 4.455-9.885 9.942-9.885 2.654 0 5.145 1.035 7.021 2.91 1.875 1.875 2.909 4.371 2.909 7.026-.004 5.444-4.46 9.885-9.935 9.885M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.447h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.495-8.411"/></svg>
+    </a>
+    <a href="https://www.instagram.com/sinchon.miliclinic/" target="_blank" rel="noopener" class="mili-float-btn instagram" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>
+    </a>
+</div>
+
+</body>
+</html>
